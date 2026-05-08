@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: gestion_pharmacie
+
+  profiles:
+    active: postgres,dev,
+
+  datasource:
+    url: ${DBE_DATABASE_URL:jdbc:postgres://localhost:5234/gestion-pharmacie-dev}
+    username: ${USER:postgres}
+    password: ${mdp:root}
+
+  jpa:
+    hibernate:
+      ddl-auto: create
